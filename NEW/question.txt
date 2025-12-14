@@ -1,0 +1,64 @@
+What is the size of int data type in Java?
+2 bytes
+4 bytes
+8 bytes
+Depends on OS
+2
+
+Which keyword is used to inherit a class in Java?
+this
+super
+extends
+implements
+3
+
+Which of these is not a Java feature?
+Object-oriented
+Platform independent
+Use of pointers
+Secure
+3
+
+Which method is the entry point of a Java program?
+start()
+run()
+main()
+init()
+3
+
+Which company developed Java?
+Microsoft
+Apple
+Sun Microsystems
+Google
+3
+
+Which operator is used to compare two values?
+=
+==
+!=
+<=
+2
+
+Which package is automatically imported in Java?
+java.util
+java.io
+java.lang
+java.awt
+3
+
+Which loop is guaranteed to execute at least once?
+for
+while
+do-while
+foreach
+3
+
+Which keyword is used to create an object?
+class
+new
+object
+create
+2
+
+W
